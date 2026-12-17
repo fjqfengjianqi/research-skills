@@ -1,0 +1,4 @@
+interface:
+  display_name: "LaTeX 论文中英逐句精读"
+  short_description: "按英文意群逐句对照翻译，段间加虚线，保留行内和行间公式并展示原图"
+  default_prompt: "使用 $latex-bilingual-reading 按英文思路逐句翻译指定内容，一行英文一行中文，用斜线对应划分意群，段落之间加虚线，保持行内和行间公式的原有形式，并尽量在对话中直接展示原图。"

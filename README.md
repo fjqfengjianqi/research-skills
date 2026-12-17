@@ -1,7 +1,5 @@
 # Research Skills
 
-这里是我平时自己用的 Skills。每个 Skill 都是按我自己的习惯写的，大家有需要的话可以下载下来用。
-
 ## Skills 列表
 
 1. [**LaTeX 论文逐句翻译**](skills/latex-bilingual-reading/SKILL.md)（LaTeX Paper Translator）
